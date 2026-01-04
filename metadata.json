@@ -1,0 +1,7 @@
+{
+  "name": "Elite Fitness Center",
+  "description": "A comprehensive, high-performance fitness center website featuring member portals, e-commerce, and advanced class scheduling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
